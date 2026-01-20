@@ -1,0 +1,1 @@
+self.__NEXT_FONT_MANIFEST="{\"pages\":{},\"app\":{\"/Users/lucaschambeck/Library/CloudStorage/ProtonDrive-schambeck@pm.me-folder/Nachhaltigkeit und KI/website_greenmind_antigravity/app/layout\":[\"static/media/9a4ee768fed045da-s.p.woff2\"]},\"appUsingSizeAdjust\":true,\"pagesUsingSizeAdjust\":false}"

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <defs>
+    <!-- Futuristic neon glow gradient -->
+    <linearGradient id="neonGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#00ff88;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#10b981;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#059669;stop-opacity:1" />
+    </linearGradient>
+    <!-- Outer glow filter -->
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.5" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  <!-- Tech pointer shape -->
+  <g filter="url(#glow)">
+    <!-- Main arrow/pointer shape -->
+    <path d="M4 2 L4 24 L10 18 L14 26 L18 24 L14 16 L22 16 Z" 
+          fill="url(#neonGradient)" 
+          stroke="#00ff88" 
+          stroke-width="0.5"/>
+    <!-- Inner tech detail line -->
+    <path d="M6 6 L6 18" stroke="rgba(255,255,255,0.6)" stroke-width="1" stroke-linecap="round"/>
+    <!-- Small tech accent -->
+    <circle cx="6" cy="6" r="1.5" fill="rgba(255,255,255,0.8)"/>
+  </g>
+</svg>
